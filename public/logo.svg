@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="caretLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="rounded">
+      <rect width="200" height="200" rx="44" ry="44"/>
+    </clipPath>
+  </defs>
+
+  <!-- Background -->
+  <rect width="200" height="200" rx="44" ry="44" fill="url(#bg)"/>
+
+  <!-- Border -->
+  <rect width="200" height="200" rx="44" ry="44" fill="none" stroke="#334155" stroke-width="2"/>
+
+  <!-- Caret › -->
+  <text x="38" y="96" font-family="monospace" font-size="36" font-weight="bold" fill="#22d3ee">›</text>
+
+  <!-- Caret trailing line -->
+  <rect x="68" y="82" width="94" height="6" rx="3" fill="url(#caretLine)"/>
+
+  <!-- Log line 1 - green (info) -->
+  <rect x="38" y="112" width="76" height="6" rx="3" fill="#22c55e"/>
+
+  <!-- Log line 2 - blue (debug) -->
+  <rect x="38" y="128" width="56" height="6" rx="3" fill="#3b82f6"/>
+
+  <!-- Log line 3 - amber (warn) -->
+  <rect x="38" y="144" width="66" height="6" rx="3" fill="#f59e0b"/>
+</svg>
