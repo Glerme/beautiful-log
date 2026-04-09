@@ -1,0 +1,93 @@
+[
+  {
+    "id": "7",
+    "level": "unknown",
+    "message": "> @isa/mobile@0.0.1 start",
+    "raw": "> @isa/mobile@0.0.1 start"
+  },
+  {
+    "id": "8",
+    "level": "unknown",
+    "message": "> NODE_OPTIONS=--openssl-legacy-provider react-native start --reset-cache",
+    "raw": "> NODE_OPTIONS=--openssl-legacy-provider react-native start --reset-cache"
+  },
+  {
+    "id": "9",
+    "level": "unknown",
+    "message": "\u001b[220D┌──────────────────────────────────────────────────────────────────────────────┐",
+    "raw": "\u001b[220D┌──────────────────────────────────────────────────────────────────────────────┐"
+  },
+  {
+    "id": "10",
+    "level": "unknown",
+    "message": "│                                                                              │",
+    "raw": "│                                                                              │"
+  },
+  {
+    "id": "11",
+    "level": "unknown",
+    "message": "│  Running Metro Bundler on port 8081.                                         │",
+    "raw": "│  Running Metro Bundler on port 8081.                                         │"
+  },
+  {
+    "id": "12",
+    "level": "unknown",
+    "message": "│                                                                              │",
+    "raw": "│                                                                              │"
+  },
+  {
+    "id": "13",
+    "level": "unknown",
+    "message": "│  Keep Metro running while developing on any JS projects. Feel free to        │",
+    "raw": "│  Keep Metro running while developing on any JS projects. Feel free to        │"
+  },
+  {
+    "id": "14",
+    "level": "unknown",
+    "message": "│  close this tab and run your own Metro instance if you prefer.               │",
+    "raw": "│  close this tab and run your own Metro instance if you prefer.               │"
+  },
+  {
+    "id": "15",
+    "level": "unknown",
+    "message": "│                                                                              │",
+    "raw": "│                                                                              │"
+  },
+  {
+    "id": "16",
+    "level": "unknown",
+    "message": "│  https://github.com/facebook/react-native                                    │",
+    "raw": "│  https://github.com/facebook/react-native                                    │"
+  },
+  {
+    "id": "17",
+    "level": "unknown",
+    "message": "│                                                                              │",
+    "raw": "│                                                                              │"
+  },
+  {
+    "id": "18",
+    "level": "unknown",
+    "message": "└──────────────────────────────────────────────────────────────────────────────┘",
+    "raw": "└──────────────────────────────────────────────────────────────────────────────┘"
+  },
+  {
+    "id": "19",
+    "level": "unknown",
+    "message": "\u001b[220DLooking for JS files in",
+    "raw": "\u001b[220DLooking for JS files in"
+  },
+  {
+    "id": "20",
+    "level": "unknown",
+    "message": "/home/gui/Documents/neurons/isa-mobile-v2",
+    "raw": "/home/gui/Documents/neurons/isa-mobile-v2"
+  },
+  {
+    "id": "21",
+    "level": "warn",
+    "source": "warning",
+    "message": "warning: the transform cache was reset.",
+    "raw": "warning: the transform cache was reset."
+  }
+]
